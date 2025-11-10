@@ -4,7 +4,8 @@
     "description": "SPL token register script",
     "main": "index.ts",
     "scripts": {
-        "start": "ts-node src/index.ts"
+        "start": "ts-node src/index.ts",
+        "dev": "node dist/index.js"
     },
     "keywords": [],
     "author": "test",
